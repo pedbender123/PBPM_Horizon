@@ -1,0 +1,21 @@
+# Ambiente e Logs
+.env
+.venv
+venv/
+__pycache__/
+*.pyc
+*.log
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.env
+
+# Database Local
+*.db
+*.sqlite3
+postgres-data/
+
+# IDE
+.vscode/
+.idea/
